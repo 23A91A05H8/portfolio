@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Likhitha Palisetti | Full-Stack Developer</title>
+<meta name="description" content="Projects, skills, internships and certifications of Likhitha Palisetti, B.Tech CSE student.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#17102b;--card:#231a40;--text:#f2efff;--mute:#b9b0d9;--v:#8b6cff;--c:#ff7a70;--a:#ffc857}
+.light{--bg:#f7f5ff;--card:#fff;--text:#1d1536;--mute:#574d78;--v:#5b3fd6;--c:#c9362f;--a:#8a5a00}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{background:var(--bg);color:var(--text);font:16px/1.65 Figtree,sans-serif;overflow-x:hidden}
+h1,h2,h3{font-family:'Bricolage Grotesque',sans-serif;line-height:1.1}
+h2{font-size:clamp(1.8rem,4vw,2.6rem);margin-bottom:28px}a{color:inherit}
+#bar{position:fixed;top:0;left:0;height:3px;background:linear-gradient(90deg,var(--v),var(--c),var(--a));z-index:9}
+nav{position:sticky;top:0;z-index:8;display:flex;gap:18px;justify-content:center;flex-wrap:wrap;padding:14px;background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:blur(10px)}
+nav a{text-decoration:none;color:var(--mute)}nav a:hover,nav a.on{color:var(--a)}
+button{font:inherit;cursor:pointer;background:none;border:1px solid var(--v);color:var(--text);border-radius:99px;padding:2px 14px}
+section,footer{max-width:1080px;margin:auto;padding:72px 22px}
+header{position:relative;min-height:88vh;display:flex;align-items:center;justify-content:center}
+canvas{position:absolute;inset:0;width:100%;height:100%;opacity:.55}
+.hero{position:relative;display:flex;gap:50px;align-items:center;flex-wrap:wrap-reverse;justify-content:center;padding:30px 22px;max-width:1080px}
+.hero>div:first-child{flex:1 1 420px}
+h1{font-size:clamp(2.8rem,8vw,5.4rem)}
+#role{color:var(--a);font-size:1.4rem;min-height:2.4em}
+.photo{width:260px;height:260px;border-radius:50%;padding:6px;position:relative;display:grid;place-items:center;font:800 4rem 'Bricolage Grotesque'}
+.photo:before{content:"";position:absolute;inset:0;border-radius:50%;background:conic-gradient(var(--v),var(--c),var(--a),var(--v));animation:spin 8s linear infinite}
+.photo span,.photo img{position:absolute;inset:6px;width:248px;height:248px;border-radius:50%;object-fit:cover;background:var(--card);display:grid;place-items:center}
+@keyframes spin{to{transform:rotate(1turn)}}
+.btn{display:inline-block;padding:10px 20px;border-radius:10px;text-decoration:none;border:1px solid var(--v);margin:14px 8px 0 0;transition:.2s}
+.btn.fill{background:var(--v);color:#fff}.btn:hover{transform:translateY(-3px);box-shadow:0 8px 24px #8b6cff55}
+.grid{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(290px,1fr))}
+.card{background:var(--card);border-radius:18px;padding:22px;border:1px solid #8b6cff33}
+.project{padding:0;overflow:hidden;display:flex;flex-direction:column;transition:transform .15s}
+.art{height:120px;display:grid;place-items:center;font:800 2.2rem 'Bricolage Grotesque';color:#fff}
+.body{padding:20px;flex:1;display:flex;flex-direction:column;gap:10px}.body p{color:var(--mute)}.links{margin-top:auto}
+.tags span{display:inline-block;border:1px solid #8b6cff66;border-radius:99px;padding:2px 11px;margin:0 6px 7px 0;font-size:.85rem}
+#filters{margin-bottom:20px;display:flex;gap:10px;flex-wrap:wrap}#filters .on{background:var(--v);color:#fff}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:16px;margin-top:26px}
+.stats b{display:block;font:800 2.4rem 'Bricolage Grotesque';color:var(--c)}
+.time{border-left:3px solid var(--v);padding-left:24px;display:grid;gap:26px}
+.slider{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:14px}
+.slider a{flex:0 0 250px;scroll-snap-align:start;text-decoration:none;min-height:130px}.slider a:hover{border-color:var(--a)}
+input,textarea{width:100%;font:inherit;padding:12px;margin-bottom:12px;border-radius:10px;border:1px solid #8b6cff66;background:var(--card);color:var(--text)}
+.js .rv{opacity:0;transform:translateY(24px);transition:.6s}.js .rv.in{opacity:1;transform:none}
+footer{text-align:center;color:var(--mute)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+section,footer{max-width:1500px;padding:80px 4vw}.hero{max-width:1500px;width:100%;justify-content:space-between;padding:30px 6vw}
+header{min-height:92vh}canvas{opacity:.9}h2{font-size:clamp(2.4rem,6vw,4.6rem)}
+h1{font-size:clamp(3rem,8.5vw,8rem);background:linear-gradient(90deg,var(--text),var(--v),var(--c),var(--a),var(--text));background-size:300%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:flow 7s linear infinite;padding-bottom:.1em}
+@keyframes flow{to{background-position:300%}}
+body:before{content:"";position:fixed;inset:-20%;z-index:-1;pointer-events:none;background:radial-gradient(circle at 20% 30%,#8b6cff66,transparent 30%),radial-gradient(circle at 80% 25%,#ff7a7044,transparent 28%),radial-gradient(circle at 60% 85%,#14c8b444,transparent 30%);animation:drift 12s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translate(8%,-6%) rotate(12deg) scale(1.15)}}
+#glow{position:fixed;width:420px;height:420px;margin:-210px;border-radius:50%;pointer-events:none;background:radial-gradient(#8b6cff33,transparent 65%);z-index:7;left:-999px}
+.photo{width:min(400px,78vw);height:min(400px,78vw);margin:40px 0}.photo span,.photo img{inset:8px;width:calc(100% - 16px);height:calc(100% - 16px)}
+.photo:after{content:"";position:absolute;inset:-34px;border:2px dashed #8b6cff88;border-radius:50%;animation:spin 25s linear infinite reverse}
+.photo i{position:absolute;z-index:2;font:600 .95rem Figtree;padding:8px 16px;border-radius:99px;background:var(--card);border:1px solid var(--v);box-shadow:0 0 22px #8b6cff77;animation:bob 3s ease-in-out infinite alternate}
+@keyframes bob{to{translate:0 -18px}}
+.band{overflow:hidden;background:linear-gradient(90deg,var(--v),var(--c));color:#fff;rotate:-1.5deg;width:104%;margin-left:-2%;padding:16px 0;font:800 1.8rem 'Bricolage Grotesque';white-space:nowrap}
+.band div{display:inline-block;animation:slide 22s linear infinite}@keyframes slide{to{transform:translateX(-50%)}}
+#cloud{position:relative;height:420px;margin-bottom:30px}#cloud b{position:absolute;left:50%;top:50%;white-space:nowrap;color:var(--text)}
+#pj{grid-template-columns:1fr;gap:56px}.project{display:grid;grid-template-columns:1.1fr 1fr;min-height:360px;box-shadow:0 20px 60px #0006}.project:nth-child(even) .art{order:2}
+.project:hover{border-color:var(--c);box-shadow:0 0 50px #8b6cff77}.art{height:auto;min-height:260px;position:relative;overflow:hidden;perspective:700px}.body{justify-content:center;padding:36px}.body h3{font-size:2.2rem}.links{margin-top:0}
+.win{width:78%;height:210px;background:#120c24dd;border-radius:14px;box-shadow:0 18px 40px #0008;display:flex;align-items:flex-end;justify-content:center;gap:12px;padding:20px;position:relative;animation:bob 4s ease-in-out infinite alternate}
+.win:before{content:"● ● ●";position:absolute;top:8px;left:14px;color:var(--a);font-size:.7rem}
+.chart u{width:11%;height:70%;background:linear-gradient(var(--a),var(--c));border-radius:6px;transform-origin:bottom;animation:grow 1.6s ease-in-out infinite alternate}@keyframes grow{to{transform:scaleY(.3)}}
+.scan u{position:absolute;left:10%;height:10px;width:70%;background:#8b6cff88;border-radius:5px}.scan:after{content:"";position:absolute;left:0;right:0;height:3px;background:#4dffd2;box-shadow:0 0 18px #4dffd2;top:15%;animation:scan 2.4s ease-in-out infinite alternate}@keyframes scan{to{top:90%}}
+.cube{position:absolute;width:90px;height:90px;top:70px;left:calc(50% - 45px);transform-style:preserve-3d;animation:turn 8s linear infinite}.cube u{position:absolute;inset:0;border:2px solid #7ef9ff;background:#7ef9ff22}@keyframes turn{to{transform:rotateX(360deg) rotateY(720deg)}}
+.js .project{opacity:0;translate:-90px 0;transition:opacity .7s,translate .7s,transform .15s}.js .project:nth-child(even){translate:90px 0}.js .project.in{opacity:1;translate:0}
+@media(max-width:800px){.project{grid-template-columns:1fr}.project:nth-child(even) .art{order:0}}
+
+.photo:before,.photo:after{display:none}.photo{width:min(340px,80vw);height:min(425px,100vw);border-radius:16px;padding:0}
+.photo span,.photo img{inset:0;width:100%;height:100%;border-radius:16px;border:1px solid #8b6cff66;box-shadow:0 24px 60px #0007}
+h1{background:none;color:var(--text);animation:none}body:before{opacity:.45}#glow{opacity:.5}
+
+/* about */
+.stats{display:none}.about{display:grid;grid-template-columns:1fr 1.1fr;gap:40px;align-items:center}.about>p{font-size:1.5rem;line-height:1.7}
+.term{background:#0e0920;color:#e8e4ff;border:1px solid #8b6cff66;border-radius:14px;box-shadow:0 30px 70px #0008;font:15px/2 Consolas,monospace;padding:18px 24px;min-height:300px}.term b{color:#ffc857}.term em{color:#4dffd2;font-style:normal}.term div{animation:in .4s both}@keyframes in{from{opacity:0;translate:-12px 0}}
+/* projects: stacking showcase */
+#pj{display:block}#pj .project{position:sticky;margin-bottom:12vh;min-height:430px;background:var(--card)}.body h3{font-size:2.6rem}
+/* timeline */
+.time{border:0;padding:0;position:relative;gap:30px}.time:before,.time:after{content:"";position:absolute;left:50%;top:0;width:3px;height:100%;background:#8b6cff33}.time:after{background:linear-gradient(var(--v),var(--c),var(--a));height:var(--p,0%);box-shadow:0 0 14px var(--v)}
+.time>div{width:calc(50% - 44px);position:relative;background:var(--card);padding:24px;border-radius:14px;border:1px solid #8b6cff44;text-align:right;transition:.4s}.time>div:nth-child(even){margin-left:auto;text-align:left}
+.time>div:before{content:"";position:absolute;top:28px;right:-53px;width:15px;height:15px;border-radius:50%;background:var(--bg);border:3px solid var(--v);z-index:2}.time>div:nth-child(even):before{right:auto;left:-53px}.time>div.lit{border-color:var(--a);box-shadow:0 0 30px #8b6cff55}.time>div.lit:before{background:var(--a)}
+/* certifications ring */
+#certs{text-align:center;overflow:hidden}.trophy{display:block;text-decoration:none;margin:0 auto 30px;max-width:760px;padding:26px;border-radius:18px;background:linear-gradient(110deg,#3b2a05,#8a6412,#3b2a05);background-size:200%;color:#fff3d0;border:1px solid #ffc857;animation:flow 6s linear infinite}.trophy b{display:block;font:800 1.8rem 'Bricolage Grotesque'}
+.stage{perspective:1400px;height:300px;touch-action:pan-y;cursor:grab}#ct{display:block;overflow:visible;position:relative;width:230px;height:240px;margin:30px auto;transform-style:preserve-3d;transition:transform .8s}
+#ct a{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:10px;backface-visibility:hidden;border-top:4px solid var(--a);box-shadow:0 20px 40px #0006}#ct a:before{content:"✓";width:52px;height:52px;border-radius:50%;display:grid;place-items:center;font-size:1.5rem;color:#fff;background:linear-gradient(135deg,var(--v),var(--c))}
+/* contact */
+.touch{display:grid;grid-template-columns:1fr 1.2fr;border-radius:22px;overflow:hidden;border:1px solid #8b6cff55;box-shadow:0 30px 80px #0007;background:var(--card)}.info{padding:44px;background:linear-gradient(145deg,#4a2fc4,#241552);color:#fff;display:grid;gap:18px;align-content:center;overflow-wrap:anywhere}.info a,.info button{color:#fff}.info button{justify-self:start;border-color:#fff8}#form{padding:44px}#form input,#form textarea{background:transparent;border:0;border-bottom:2px solid #8b6cff66;border-radius:0}#form :focus{border-color:var(--a)}
+@media(max-width:800px){.about,.touch{grid-template-columns:1fr}.time:before,.time:after{left:6px}.time>div,.time>div:nth-child(even){width:auto;margin-left:34px;text-align:left}.time>div:before,.time>div:nth-child(even):before{left:-35px;right:auto}#pj .project{position:relative;top:0!important}}
+@media(max-height:650px){#pj .project{position:relative;top:0!important}}
+
+.about>p{font-size:1.1rem;color:var(--mute);border-left:4px solid var(--v);padding-left:26px}.about strong{display:block;font:800 clamp(1.9rem,3.2vw,3rem)/1.15 'Bricolage Grotesque';color:var(--text);margin-bottom:18px}.about>p span{display:block;margin-top:14px}
+.stage{perspective:2600px;width:100%}#ct{width:260px}#ct a:before{display:none}.ico{width:68px;height:68px;border-radius:50%;display:grid;place-items:center;font-size:2rem;background:#8b6cff26;border:2px solid var(--v)}.ico img{width:52px;height:52px;object-fit:contain}
+</style></head><body>
+<div id="bar"></div>
+<nav><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#certs">Certifications</a><a href="#contact">Contact</a><button id="theme">Light / dark</button></nav>
+<header><canvas id="net"></canvas><div class="hero">
+<div><h1>Likhitha Palisetti</h1><p id="role">Full-stack developer</p>
+<p>Computer Science student building web applications, REST APIs, database-driven systems and AI-powered features.</p>
+<a class="btn fill" href="#projects">View projects</a><a class="btn" href="assets/resume.pdf" download>Download resume</a><br>
+<a class="btn" target="_blank" href="https://github.com/23A91A05H8">GitHub</a><a class="btn" target="_blank" href="https://www.linkedin.com/in/likhitha-palisetti-215929290/">LinkedIn</a></div>
+<!-- Add your photo as assets/profile.jpg -->
+<div class="photo"><span>LP</span><img src="assets/profile.jpg" alt="Likhitha Palisetti" onerror="this.remove()"></div>
+</div></header>
+
+<section id="about" class="rv"><h2>About me</h2>
+<p>I am pursuing a B.Tech in Computer Science and Engineering at Aditya Engineering College, Surampalem (2023–2027), with a CGPA of 9.11. I like turning practical problems into reliable, easy-to-use software.</p>
+<div class="stats">
+<div class="card"><b data-n="250">250+</b>LeetCode problems</div><div class="card"><b data-n="180">180+</b>GeeksforGeeks problems</div>
+<div class="card"><b data-n="30">30+</b>CodeChef contests</div><div class="card"><b data-n="6">6</b>Featured projects</div></div></section>
+
+<section id="skills" class="rv"><h2>Skills</h2><div class="grid" id="sk"></div></section>
+
+<section id="projects"><h2>Projects</h2><div id="filters"></div><div class="grid" id="pj"></div></section>
+
+<section id="experience" class="rv"><h2>Experience and education</h2><div class="time">
+<div><h3>Full Stack Development Intern, Technical Hub Pvt. Ltd.</h3><p>May 4 – June 26, 2026. React Native development of responsive, mobile-focused applications.</p><a target="_blank" href="https://drive.google.com/file/d/1yFzteIwu8ufYdWQRm5FSPG031dR6uOZ1/view">View certificate</a></div>
+<div><h3>Summer Intern, Technical Hub Pvt. Ltd.</h3><p>May 1 – June 30, 2025. React Native, responsive UI and mobile design.</p><a target="_blank" href="https://drive.google.com/file/d/11DHmrhIxyo-75z9nyOZ0QtuN9Hj-UypS/view">View certificate</a></div>
+<div><h3>B.Tech CSE, Aditya Engineering College</h3><p>2023–2027. CGPA 9.11.</p></div>
+<div><h3>Senior Secondary (MPC), Narayana Junior College</h3><p>2021–2023. CGPA 9.65.</p></div></div></section>
+
+<section id="certs" class="rv"><h2>Certifications and achievements</h2><div class="slider" id="ct"></div>
+<button id="prev" aria-label="Previous">‹</button> <button id="next" aria-label="Next">›</button></section>
+
+<section id="contact" class="rv"><h2>Get in touch</h2>
+<p>Email <a href="mailto:likhitha.palisetti06@gmail.com">likhitha.palisetti06@gmail.com</a>, or write here. This opens your email app.</p><br>
+<form id="form"><input id="nm" placeholder="Your name" required><textarea id="msg" rows="4" placeholder="Your message" required></textarea><button class="btn fill">Open email draft</button></form></section>
+<footer>© 2026 Likhitha Palisetti</footer>
+
+<script>
+const $=s=>document.querySelector(s),$$=s=>document.querySelectorAll(s),calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const skills={Languages:'C,C++,Java,Python,JavaScript,TypeScript',Frontend:'HTML5,CSS3,React.js,Next.js,React Native,Tailwind CSS','Backend and APIs':'Node.js,Express.js,FastAPI,REST APIs',Databases:'SQL,PL/SQL,MySQL,MongoDB,MongoDB Atlas,Supabase','AI and tools':'Gemini API,NLP basics,Git,GitHub,Docker,Linux,Postman','Core concepts':'DSA,OOP,DBMS,Operating Systems,Computer Networks'};
+$('#sk').innerHTML=Object.entries(skills).map(([k,v])=>`<div class="card tags"><h3>${k}</h3><br>${v.split(',').map(s=>`<span>${s}</span>`).join('')}</div>`).join('');
+const gh='https://github.com/23A91A05H8/';
+// name, category, description, tech, repo, live
+const P=[
+['LateComers','Full stack','Campus platform for late-attendance tracking, visitor registration and entry monitoring, with role-based access, Excel/CSV reports and parent and faculty notifications. Deployed for use at Aditya University.','React,Node.js,Express,MongoDB,Gemini API','LateComers-Management-System-Demo','https://late-comers-management-system-demo.vercel.app'],
+['KrishiiTech','AI','Smart farming platform combining crop disease analysis, farming assistance, weather, market information and crop management.','Next.js,React,Tailwind CSS,Gemini API,Chart.js','KrishiiTech','https://krishii-tech.vercel.app/signin'],
+['CodeGuardian AI','AI','Code review assistant for explanation, bug detection, security analysis, refactoring, test generation and documentation.','React,TypeScript,Node.js,FastAPI,MongoDB,Docker','CodeGuardian-AI','https://code-guardian-ai-ruby.vercel.app/'],
+['Kogata Precision','AI','AI mould generator prototype with CAD analysis, 3D STL preview, production dashboard and quality inspection views, using simulated manufacturing data.','Next.js,TypeScript,Three.js,FastAPI,MongoDB,Docker','Kogata-Precision-AI-Mould-Generator','https://kogata-precision-ai-mould-generator.vercel.app/'],
+['DataGuard','Data','Data quality and master data tool that imports, validates, de-duplicates, cleanses, reconciles and audits customer, supplier and product records.','Python,Streamlit,SQLite,SQL','DataGuard',''],
+['Planurise','Frontend','Event planning website with a guided flow from venue to entertainment, live budget, GST invoice, package estimator and guest list. Payments are simulated.','HTML5,CSS3,JavaScript,localStorage','Planurise','https://23a91a05h8.github.io/Planurise/']];
+$('#pj').innerHTML=P.map(([n,c,d,t,r,l],i)=>`<article class="card project" data-c="${c}"><div class="art" style="background:linear-gradient(${120+i*35}deg,#5b3fd6,${['#ff7a70','#0f9d8a','#c2418f','#2f6fdf','#d97a1f','#a8327a'][i]})">${n}</div><div class="body"><h3>${n}</h3><p>${d}</p><div class="tags">${t.split(',').map(s=>`<span>${s}</span>`).join('')}</div><div class="links"><a class="btn" target="_blank" href="${gh+r}">Check GitHub</a>${l?`<a class="btn fill" target="_blank" href="${l}">Check live demo</a>`:''}</div></div></article>`).join('');
+['All','Full stack','AI','Data','Frontend'].forEach((c,i)=>{const b=document.createElement('button');b.textContent=c;if(!i)b.className='on';b.onclick=()=>{$$('#filters button').forEach(x=>x.classList.toggle('on',x==b));$$('.project').forEach(p=>p.style.display=c=='All'||p.dataset.c==c?'':'none')};$('#filters').append(b)});
+const d=id=>`https://drive.google.com/file/d/${id}/view`;
+$('#ct').innerHTML=[['HP Power Lab semifinalist','Top 34 of 1,31,868 teams; HPCL internship offer',d('1GqvkxQFb6G_Pq00v4pAvY5-emNW7N4C7')],['Oracle Java','Oracle Academy',d('19kcnB3-RwTR9F3mI_jEGUz-QQ8XoCKWp')],['MongoDB Associate Developer','MongoDB',d('1kZAiaeCJ8BiTRpAxatWSFNyYn1o24APU')],['RHCSA','Red Hat',d('1eecfJa8vykMSgJENAzEkS3xWyxWrfR1l')],['GitHub Foundations','Microsoft GitHub',d('1E8xv30Pk3-HBBPhIZPPfuLslOzuZKfhG')],['Python','Red Hat',d('12844LOipEMOn8aPSgurP4-CptFvMvEUv')],['HTML and CSS','Pearson IT Specialist',d('1NeNmGBiEvFBdRsNwSLpqE57nYFD4uN-L')],['LeetCode','250+ problems solved','https://leetcode.com/u/user4302T/'],['GeeksforGeeks','180+ problems solved','https://www.geeksforgeeks.org/profile/likhithapalisetti'],['HackerRank','5-star SQL; 3-star C, C++, Java, Python and more','https://www.hackerrank.com/profile/likhitha_palise1']].map(([n,s,u])=>`<a class="card" target="_blank" href="${u}"><h3>${n}</h3><p>${s}</p></a>`).join('');
+$('#prev').onclick=()=>$('#ct').scrollBy({left:-266,behavior:'smooth'});$('#next').onclick=()=>$('#ct').scrollBy({left:266,behavior:'smooth'});
+$('#theme').onclick=()=>document.documentElement.classList.toggle('light');
+$('#form').onsubmit=e=>{e.preventDefault();location.href=`mailto:likhitha.palisetti06@gmail.com?subject=${encodeURIComponent('Portfolio message from '+$('#nm').value)}&body=${encodeURIComponent($('#msg').value)}`};
+$$('.project').forEach(p=>{p.onmousemove=e=>{if(calm)return;const r=p.getBoundingClientRect();p.style.transform=`perspective(800px) rotateY(${(e.clientX-r.left)/r.width*6-3}deg) rotateX(${3-(e.clientY-r.top)/r.height*6}deg)`};p.onmouseleave=()=>p.style.transform=''});
+addEventListener('scroll',()=>{$('#bar').style.width=scrollY/(document.body.scrollHeight-innerHeight)*100+'%';let cur;$$('section').forEach(s=>{if(s.getBoundingClientRect().top<200)cur=s.id});$$('nav a').forEach(a=>a.classList.toggle('on',a.hash=='#'+cur))});
+if('IntersectionObserver'in window){document.documentElement.classList.add('js');const o=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');o.unobserve(e.target);e.target.querySelectorAll('[data-n]').forEach(b=>{const n=+b.dataset.n,plus=n>6?'+':'';let k=0;const t=setInterval(()=>{k++;b.textContent=Math.round(n*k/30)+plus;if(k==30)clearInterval(t)},35)})}),{threshold:.1});$$('.rv').forEach(s=>o.observe(s))}
+const roles=['Full-stack developer','React and Node.js builder','AI feature integrator','Problem solver'];let ri=0,ch=0,del=false;
+if(!calm)(function type(){const w=roles[ri];ch+=del?-1:1;$('#role').textContent=w.slice(0,ch);let wait=del?40:85;if(ch==w.length){del=true;wait=1500}else if(!ch){del=false;ri=(ri+1)%roles.length}setTimeout(type,wait)})();
+const cv=$('#net'),x=cv.getContext('2d');let pts=[];
+function size(){cv.width=cv.offsetWidth;cv.height=cv.offsetHeight;pts=Array.from({length:Math.min(70,cv.width/16)},()=>[Math.random()*cv.width,Math.random()*cv.height,Math.random()-.5,Math.random()-.5])}
+function draw(){x.clearRect(0,0,cv.width,cv.height);x.fillStyle=x.strokeStyle='#8b6cff';pts.forEach((p,i)=>{p[0]+=p[2]*.5;p[1]+=p[3]*.5;if(p[0]<0||p[0]>cv.width)p[2]*=-1;if(p[1]<0||p[1]>cv.height)p[3]*=-1;x.globalAlpha=1;x.fillRect(p[0],p[1],3,3);pts.slice(i+1).forEach(q=>{const k=Math.hypot(p[0]-q[0],p[1]-q[1]);if(k<120){x.globalAlpha=1-k/120;x.beginPath();x.moveTo(p[0],p[1]);x.lineTo(q[0],q[1]);x.stroke()}})});if(!calm)requestAnimationFrame(draw)}
+addEventListener('resize',size);size();draw();
+</script><div id="glow"></div><script>
+addEventListener('pointermove',e=>{$('#glow').style.left=e.clientX+'px';$('#glow').style.top=e.clientY+'px';const r=cv.getBoundingClientRect(),mx=e.clientX-r.left,my=e.clientY-r.top;pts.forEach(p=>{const dx=mx-p[0],dy=my-p[1],k=Math.hypot(dx,dy);if(k<180){p[0]+=dx*.03;p[1]+=dy*.03}})});
+const words=Object.values(skills).join(',').split(',');
+const cl=document.createElement('div');cl.id='cloud';$('#sk').before(cl);
+const tags=words.map((w,i)=>{const e=document.createElement('b');e.textContent=w;cl.append(e);const y=1-2*(i+.5)/words.length,r=Math.sqrt(1-y*y),a=i*2.4;return[e,Math.cos(a)*r,y,Math.sin(a)*r]});
+let ang=0;(function orbit(){if(!calm)ang+=.004;const R=Math.min(cl.offsetWidth*.4,420);tags.forEach(([e,X,Y,Z])=>{const px=X*Math.cos(ang)-Z*Math.sin(ang),z=X*Math.sin(ang)+Z*Math.cos(ang);e.style.transform=`translate(-50%,-50%) translate(${px*R}px,${Y*185}px) scale(${.8+z*.45})`;e.style.opacity=.6+z*.4});requestAnimationFrame(orbit)})();
+const kinds={LateComers:'chart',KrishiiTech:'chart','CodeGuardian AI':'scan','Kogata Precision':'cube',DataGuard:'scan',Planurise:'chart'};
+const po=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');po.unobserve(e.target)}}),{threshold:.15});
+$$('.project').forEach(p=>{const k=kinds[p.querySelector('h3').textContent];p.querySelector('.art').innerHTML=k=='cube'?`<div class="win"></div><div class="cube">${['','rotateY(90deg)','rotateY(180deg)','rotateY(-90deg)','rotateX(90deg)','rotateX(-90deg)'].map(t=>`<u style="transform:${t} translateZ(45px)"></u>`).join('')}</div>`:`<div class="win ${k}">${[0,1,2,3,4,5].map(i=>`<u style="${k=='chart'?'animation-delay:-'+i*.35+'s':'top:'+(40+i*26)+'px;width:'+(40+i*17%45)+'%'}"></u>`).join('')}</div>`;po.observe(p)});
+if(0)setInterval(()=>{const c=$('#ct');if(c.matches(':hover'))return;c.scrollLeft+c.clientWidth>=c.scrollWidth-5?c.scrollTo({left:0,behavior:'smooth'}):c.scrollBy({left:266,behavior:'smooth'})},2500);
+</script>
+<script>
+const ab=$('#about'),bio=ab.querySelector('p'),wrap=document.createElement('div');wrap.className='about';bio.before(wrap);wrap.innerHTML='<div class="term"></div>';wrap.prepend(bio);
+const lines=['<em>$</em> whoami','Likhitha Palisetti, CSE 2023–2027','<em>$</em> cat achievements.txt','CGPA ............ <b>9.11</b>','LeetCode ........ <b>250+</b> problems','GeeksforGeeks ... <b>180+</b> problems','CodeChef ........ <b>30+</b> contests','HP Power Lab .... <b>Semifinalist</b>'];
+const to=new IntersectionObserver(([e])=>{if(!e.isIntersecting)return;to.disconnect();lines.forEach((l,i)=>setTimeout(()=>wrap.lastChild.insertAdjacentHTML('beforeend',`<div>${l}</div>`),i*350))});to.observe(wrap);
+$$('#pj .project').forEach((p,i)=>p.style.top=(70+i*14)+'px');
+const tl=$('.time');addEventListener('scroll',()=>{const mid=innerHeight*.7,r=tl.getBoundingClientRect();tl.style.setProperty('--p',Math.max(0,Math.min(100,(mid-r.top)/r.height*100))+'%');[...tl.children].forEach(c=>c.classList.toggle('lit',c.getBoundingClientRect().top<mid))});
+const ring=$('#ct'),cards=[...ring.children],hp=cards.shift();hp.className='trophy';hp.innerHTML='<b>🏆 HP Power Lab Semifinalist</b>Top 34 among 1,31,868 teams, with an HPCL internship offer';
+const stage=document.createElement('div');stage.className='stage';ring.before(hp,stage);stage.append(ring);
+['☕','🍃','🐧','🔀','🐍','🌐','🧩','📗','⭐'].forEach((ic,i)=>{const b=document.createElement('span');b.className='ico';b.textContent=ic;const m=new Image();m.alt='';m.onload=()=>cards.filter(c=>c.href==cards[i].href).forEach(c=>c.querySelector('.ico').replaceChildren(m.cloneNode()));m.src=`assets/cert-${i+1}.png`;cards[i].prepend(b)});
+cards.push(...cards.map(c=>ring.appendChild(c.cloneNode(true))));
+const step=360/cards.length,rad=Math.round(130/Math.tan(Math.PI/cards.length))+30;cards.forEach((c,i)=>c.style.transform=`rotateY(${i*step}deg) translateZ(${rad}px)`);
+let turn=0,sx=null,moved=false;const spin=()=>ring.style.transform=`translateZ(${-rad}px) rotateY(${turn}deg)`;spin();
+$('#prev').onclick=()=>{turn+=step;spin()};$('#next').onclick=()=>{turn-=step;spin()};
+stage.onpointerdown=e=>{sx=e.clientX;moved=false};addEventListener('pointerup',e=>{if(sx===null)return;const dx=e.clientX-sx;sx=null;if(Math.abs(dx)>30){moved=true;turn+=Math.round(dx/80)*step;spin()}});
+stage.addEventListener('click',e=>{if(moved)e.preventDefault()},true);stage.ondragstart=e=>e.preventDefault();
+if(!calm)setInterval(()=>{if(!stage.matches(':hover')){turn-=step;spin()}},2800);
+const f=$('#form'),box=document.createElement('div');box.className='touch';f.before(box);
+const old=$('#contact p');old.nextElementSibling.remove();old.remove();
+box.innerHTML=`<div class="info"><h3>Let’s work together</h3><p>Open to software development opportunities.</p><a href="mailto:likhitha.palisetti06@gmail.com">likhitha.palisetti06@gmail.com</a><button type="button" id="copy">Copy email</button><a target="_blank" href="https://www.linkedin.com/in/likhitha-palisetti-215929290/">LinkedIn profile</a><a target="_blank" href="https://github.com/23A91A05H8">GitHub profile</a></div>`;box.append(f);
+$('#copy').onclick=e=>navigator.clipboard.writeText('likhitha.palisetti06@gmail.com').then(()=>e.target.textContent='Email copied');
+</script>
+<script>
+$('.about>p').innerHTML=`<strong>I turn everyday problems into working software.</strong>From a campus system that tracks late arrivals and visitors to AI tools for farming and code review, I enjoy taking an idea through the whole stack: the interface, the APIs and the database behind it.<span>Currently in B.Tech Computer Science and Engineering at Aditya Engineering College (2023–2027), looking for a software development role where I can build reliable products and keep learning.</span>`;
+</script></body></html>
